@@ -129,4 +129,4 @@
 
 ## Диаграмма последовательности взаимодействия модулей
 
-![](https://i.ibb.co/stD798f/SeqDia.png)
+![](https://i.ibb.co/3Bwd7gg/Seq-Dia-1.png)
