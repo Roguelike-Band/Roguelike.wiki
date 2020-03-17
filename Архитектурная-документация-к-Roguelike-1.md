@@ -62,7 +62,7 @@
 
 # Композиция (диаграмма компонентов)
 
-![](https://i.ibb.co/nsW8TcD/Component-Diagram-3.png)
+![](https://i.ibb.co/Dr494rB/Component-Diagram-4.png)
 
 Предполагается реализовывать систему по шаблону Model-View-Controller. C помощью этого шаблона мы сможем отделить бизнес-логику от реализации UI.
 
