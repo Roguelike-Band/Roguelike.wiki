@@ -76,7 +76,7 @@
 
 # Логическая структура (диаграмма классов)
 
-![](https://i.ibb.co/xSbgJ4W/Roguelike1-Class-2.png)
+![](https://i.ibb.co/p0RWtKj/Roguelike1-Class-3.png)
 
 [Оригинал живёт здесь](https://drive.google.com/file/d/1lsejaYHIXhFeU8YgWbMAoXsstnG8L60-/view?usp=sharing)
 
